@@ -1,4 +1,4 @@
-# RAG LangChain4j Demo
+# RAG-Lang4J
 
 This is a small Java Maven demo that uses LangChain4j, Ollama, and PDFBox to answer questions from a local PDF resume.
 
